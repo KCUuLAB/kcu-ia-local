@@ -219,7 +219,7 @@ O Wan 2.2 gera a 16 fps. Usa `python pipeline.py suavizar clip.mp4 --fps 32`.
 Gera cada cena com `editar` a partir da mesma imagem de referência e só depois anima. Para continuar um plano, usa `ultimo-fotograma` em vez de gerar uma imagem nova.
 
 **Tenho uma ideia ou uma pergunta.**
-Vai às [Discussions](https://github.com/KCUuLAB/.github/discussions). As ideias que entram aparecem no CHANGELOG com o teu nome.
+Vai às [Discussions](https://github.com/orgs/KCUuLAB/discussions). As ideias que entram aparecem no CHANGELOG com o teu nome.
 
 ## Mais do KCU Lab
 
