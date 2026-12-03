@@ -1,6 +1,6 @@
 # KCU IA Local
 
-[![Verificar](https://github.com/KCUServices/kcu-ia-local/actions/workflows/verificar.yml/badge.svg)](https://github.com/KCUServices/kcu-ia-local/actions/workflows/verificar.yml)
+[![Verificar](https://github.com/KCUuLAB/kcu-ia-local/actions/workflows/verificar.yml/badge.svg)](https://github.com/KCUuLAB/kcu-ia-local/actions/workflows/verificar.yml)
 
 > **Isto é uma ideia, não um produto.** É a forma como nós corremos IA no nosso próprio PC, sem nuvem e sem mensalidades. Está aqui de graça para quem quiser pegar e adaptar ao seu. Sem suporte e sem garantias.
 >
@@ -219,19 +219,19 @@ O Wan 2.2 gera a 16 fps. Usa `python pipeline.py suavizar clip.mp4 --fps 32`.
 Gera cada cena com `editar` a partir da mesma imagem de referência e só depois anima. Para continuar um plano, usa `ultimo-fotograma` em vez de gerar uma imagem nova.
 
 **Tenho uma ideia ou uma pergunta.**
-Vai às [Discussions](https://github.com/orgs/KCUServices/discussions). As ideias que entram aparecem no CHANGELOG com o teu nome.
+Vai às [Discussions](https://github.com/KCUuLAB/.github/discussions). As ideias que entram aparecem no CHANGELOG com o teu nome.
 
-## Mais da KCU Services
+## Mais do KCU Lab
 
-- [kcu-stack](https://github.com/KCUServices/kcu-stack): o resto do nosso servidor caseiro.
-- Outros projetos e produtos em [github.com/KCUServices](https://github.com/KCUServices).
+- [kcu-stack](https://github.com/KCUuLAB/kcu-stack): o resto do nosso servidor caseiro.
+- Outras ferramentas em [github.com/KCUuLAB](https://github.com/KCUuLAB) e os vídeos no [YouTube](https://www.youtube.com/@KCUuLab).
 
 ## Licença
 
-[PolyForm Noncommercial 1.0.0](LICENSE): podes usar, estudar, alterar e partilhar **para uso pessoal e sem fins comerciais**. Vender, revender ou usar isto num negócio precisa de autorização: fala connosco no Instagram [@kcu.services](https://www.instagram.com/kcu.services).
+[PolyForm Noncommercial 1.0.0](LICENSE): podes usar, estudar, alterar e partilhar **para uso pessoal e sem fins comerciais**. Vender, revender ou usar isto num negócio precisa de autorização: fala connosco no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab).
 
-*Free for personal, noncommercial use. Selling or commercial use requires permission from KCU Services.*
+*Free for personal, noncommercial use. Selling or commercial use requires permission from KCU Lab.*
 
 A licença cobre o código e a documentação deste repositório, não os modelos (ver [Licenças dos modelos](#licenças-dos-modelos)).
 
-**Marca e imagens:** o nome KCU, os logótipos e as imagens dos produtos são da KCU Services, com todos os direitos reservados. A licença cobre só o código e a documentação. Ver [MARCA.md](MARCA.md).
+**Marca e imagens:** o nome KCU, os logótipos e as imagens dos produtos são do KCU Lab, com todos os direitos reservados. A licença cobre só o código e a documentação. Ver [MARCA.md](MARCA.md).
