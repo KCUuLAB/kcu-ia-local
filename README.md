@@ -1,5 +1,9 @@
 # KCU IA Local
 
+<p align="center">
+  <img src=".github/capa.png" alt="kcu-ia-local" width="820">
+</p>
+
 [![Verificar](https://github.com/KCUuLAB/kcu-ia-local/actions/workflows/verificar.yml/badge.svg)](https://github.com/KCUuLAB/kcu-ia-local/actions/workflows/verificar.yml)
 
 > **Isto é uma ideia, não um produto.** É a forma como nós corremos IA no nosso próprio PC, sem nuvem e sem mensalidades. Está aqui de graça para quem quiser pegar e adaptar ao seu. Sem suporte e sem garantias.
