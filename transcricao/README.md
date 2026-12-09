@@ -2,6 +2,8 @@
 
 Servidor que transcreve áudio e vídeo no teu PC, com a mesma API da OpenAI (`POST /v1/audio/transcriptions`). Qualquer programa que fale com a OpenAI (n8n, scripts, apps) pode usá-lo: basta trocar o endereço base para `http://127.0.0.1:8000/v1`.
 
+> **Nota (2026-12-06):** já não corremos este servidor no nosso PC. O código fica como estava na primeira versão.
+
 Mais detalhes (requisitos, instalação, definições) no [README principal](../README.md#1-transcrição-local).
 
 ## Ficheiros
