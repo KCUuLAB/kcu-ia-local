@@ -1,10 +1,32 @@
+<div align="center"><a name="readme-top"></a>
+
+<img src=".github/capa.png" alt="KCU IA Local" width="100%">
+
 # KCU IA Local
 
-<p align="center">
-  <img src=".github/capa.png" alt="kcu-ia-local" width="820">
-</p>
+**IA a correr em casa: transcrição, texto e imagem para vídeo, sem nuvem.**
 
-[![Verificar](https://github.com/KCUuLAB/kcu-ia-local/actions/workflows/verificar.yml/badge.svg)](https://github.com/KCUuLAB/kcu-ia-local/actions/workflows/verificar.yml)
+[▶️ YouTube](https://www.youtube.com/@KCUuLab) · [💬 Discord](https://discord.gg/PB48nVT9Ze) · [🎬 KCU Estúdio](https://whop.com/kcu-estudio-8e1c/) · [💡 Ideias](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)
+
+[![Verificar](https://github.com/KCUuLAB/kcu-ia-local/actions/workflows/verificar.yml/badge.svg)](https://github.com/KCUuLAB/kcu-ia-local/actions/workflows/verificar.yml) [![][licenca]](LICENSE) [![][commit]](https://github.com/KCUuLAB/kcu-ia-local/commits) [![][discord]][discord-link] [![][youtube]][youtube-link] [![][instagram]][instagram-link]
+
+</div>
+
+<details>
+<summary><kbd>Índice</kbd></summary>
+
+- [Como encaixa](#como-encaixa)
+- [1. Transcrição local](#1-transcrição-local)
+- [2. Ollama: Qwen em português de Portugal](#2-ollama-qwen-em-português-de-portugal)
+- [3. Pipeline ComfyUI](#3-pipeline-comfyui)
+- [💬 Comunidade](#-comunidade)
+- [Licenças dos modelos](#licenças-dos-modelos)
+- [Episódios](#episódios)
+- [FAQ](#faq)
+- [Mais do KCU Lab](#mais-do-kcu-lab)
+- [Licença](#licença)
+
+</details>
 
 > **Isto é uma ideia, não um produto.** É a forma como nós corremos IA no nosso próprio PC, sem nuvem e sem mensalidades. Está aqui de graça para quem quiser pegar e adaptar ao seu. Sem suporte e sem garantias.
 >
@@ -47,6 +69,12 @@ flowchart LR
 As três peças são independentes: podes usar só uma. Quando estão na mesma máquina, o servidor de transcrição trata de não as pôr a lutar pela memória da placa.
 
 ---
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
 
 ## 1. Transcrição local
 
@@ -95,6 +123,12 @@ A lista completa está em [transcricao/README.md](transcricao/README.md).
 
 ---
 
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## 2. Ollama: Qwen em português de Portugal
 
 Os modelos pequenos tendem a escorregar para o português do Brasil. Este [Modelfile](ollama/Modelfile) junta ao **Qwen 3.5 9B** uma instrução de sistema que obriga a responder em pt-PT, com vocabulário de cá, e os parâmetros de amostragem recomendados para o modelo.
@@ -111,6 +145,12 @@ ollama run qwen-pt "What is a GPU?"
 Para usar a partir de clientes OpenAI: endereço `http://127.0.0.1:11434/v1`, modelo `qwen-pt`. Mais em [ollama/README.md](ollama/README.md).
 
 ---
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
 
 ## 3. Pipeline ComfyUI
 
@@ -173,6 +213,26 @@ Exemplo completo, com encadeamento de planos, em [comfyui-pipeline/README.md](co
 
 ---
 
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
+## 💬 Comunidade
+
+| | |
+|---|---|
+| 💬 **[Discord do KCU Estúdio](https://discord.gg/PB48nVT9Ze)** | Conversa, tira dúvidas e pede ajuda privada por ticket. |
+| 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
+| ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## Licenças dos modelos
 
 Este repositório **não inclui pesos de modelos**: só links. Cada modelo tem a sua licença, que tens de respeitar:
@@ -189,6 +249,12 @@ Este repositório **não inclui pesos de modelos**: só links. Cada modelo tem a
 
 Licenças confirmadas nas páginas dos modelos a 24/11/2026. Confirma tu também antes de usar: podem mudar.
 
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## Episódios
 
 A série no YouTube mostra estas ferramentas a ser usadas e melhoradas sem cortes. Cada episódio tem uma versão do código (`ep01`, `ep02`…) para veres exatamente o que apareceu no vídeo.
@@ -198,6 +264,12 @@ A série no YouTube mostra estas ferramentas a ser usadas e melhoradas sem corte
 | 00 | *em breve* | [ep00](../../tree/ep00) | Primeira versão pública |
 
 O que mudou em cada versão está no [CHANGELOG](CHANGELOG.md).
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
 
 ## FAQ
 
@@ -225,10 +297,22 @@ Gera cada cena com `editar` a partir da mesma imagem de referência e só depois
 **Tenho uma ideia ou uma pergunta.**
 Vai às [Discussions](https://github.com/orgs/KCUuLAB/discussions). As ideias que entram aparecem no CHANGELOG com o teu nome.
 
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
 ## Mais do KCU Lab
 
 - [kcu-stack](https://github.com/KCUuLAB/kcu-stack): o resto do nosso servidor caseiro.
 - Outras ferramentas em [github.com/KCUuLAB](https://github.com/KCUuLAB) e os vídeos no [YouTube](https://www.youtube.com/@KCUuLab).
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
 
 ## Licença
 
@@ -239,3 +323,22 @@ Vai às [Discussions](https://github.com/orgs/KCUuLAB/discussions). As ideias qu
 A licença cobre o código e a documentação deste repositório, não os modelos (ver [Licenças dos modelos](#licenças-dos-modelos)).
 
 **Marca e imagens:** o nome KCU, os logótipos e as imagens dos produtos são do KCU Lab, com todos os direitos reservados. A licença cobre só o código e a documentação. Ver [MARCA.md](MARCA.md).
+
+<div align="right">
+
+[![][voltar]](#readme-top)
+
+</div>
+
+
+[voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
+[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord-link]: https://discord.gg/PB48nVT9Ze
+[instagram]: https://img.shields.io/badge/Instagram-kcuu.lab-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
+[instagram-link]: https://www.instagram.com/kcuu.lab/
+[youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
+[youtube-link]: https://www.youtube.com/@KCUuLab
+[loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
+[loja-link]: https://whop.com/kcu-services/
+[licenca]: https://img.shields.io/badge/licença-PolyForm_NC_1.0-E2B04A?style=flat-square&labelColor=black
+[commit]: https://img.shields.io/github/last-commit/KCUuLAB/kcu-ia-local?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
