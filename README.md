@@ -140,11 +140,11 @@ Os modelos pequenos tendem a escorregar para o português do Brasil. Este [Model
 ```sh
 cd ollama
 ollama pull qwen3.5:9b
-ollama create qwen-pt -f Modelfile
-ollama run qwen-pt "What is a GPU?"
+ollama create kcu -f Modelfile
+ollama run kcu "What is a GPU?"
 ```
 
-Para usar a partir de clientes OpenAI: endereço `http://127.0.0.1:11434/v1`, modelo `qwen-pt`. Mais em [ollama/README.md](ollama/README.md).
+Para usar a partir de clientes OpenAI: endereço `http://127.0.0.1:11434/v1`, modelo `kcu`. Mais em [ollama/README.md](ollama/README.md).
 
 ---
 

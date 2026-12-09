@@ -5,6 +5,7 @@ Cada versão corresponde a um episódio da série (tag `epNN`).
 ## Notas: 2026-12-09
 
 - **Transcrição:** deixámos de correr o servidor de transcrição no nosso PC (a 2026-12-06). O código não mudou e continua no repositório; o README diz agora que não é uma peça que usemos no dia a dia.
+- **Ollama:** os comandos criam agora o modelo com o nome `kcu`, o mesmo do título e do Modelfile (antes diziam `qwen-pt`).
 
 ## Mudança de casa: 2026-12-03
 
