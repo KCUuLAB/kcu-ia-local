@@ -2,6 +2,10 @@
 
 Cada versão corresponde a um episódio da série (tag `epNN`).
 
+## Notas: 2026-12-09
+
+- **Transcrição:** deixámos de correr o servidor de transcrição no nosso PC (a 2026-12-06). O código não mudou e continua no repositório; o README diz agora que não é uma peça que usemos no dia a dia.
+
 ## Mudança de casa: 2026-12-03
 
 - O repositório passou da KCU Services para o **KCU Lab** ([github.com/KCUuLAB](https://github.com/KCUuLAB)), onde ficam as ferramentas grátis que aparecem nos vídeos. Os links antigos continuam a funcionar. Se já o tinhas clonado: `git remote set-url origin https://github.com/KCUuLAB/kcu-ia-local`.

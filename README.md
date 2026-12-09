@@ -32,7 +32,7 @@
 >
 > *This is an idea, not a product: how we run AI on our own machines, free for anyone to take and adapt. No support, no warranty. (Docs in Portuguese.)*
 
-Três peças de IA local que usamos todos os dias, já sem nada nosso lá dentro:
+Três peças de IA local que montámos para o nosso servidor caseiro, já sem nada nosso lá dentro (a transcrição já não a corremos: ver a nota na secção 1):
 
 1. **[Transcrição](transcricao/)**: um servidor com a mesma API da OpenAI que transcreve áudio e vídeo com o Whisper large-v3-turbo, com tempos por palavra. Antes de carregar, liberta a placa gráfica (pede ao ComfyUI e ao Ollama para largarem os modelos).
 2. **[Ollama em pt-PT](ollama/)**: um Modelfile que põe o Qwen 3.5 9B a responder sempre em **português de Portugal**.
@@ -77,6 +77,8 @@ As três peças são independentes: podes usar só uma. Quando estão na mesma m
 </div>
 
 ## 1. Transcrição local
+
+> **Nota (2026-12-06):** tirámos este servidor do nosso PC e já não o usamos no dia a dia. O código fica aqui tal como estava na primeira versão, para quem o quiser montar.
 
 Servidor FastAPI com o [faster-whisper](https://github.com/SYSTRAN/faster-whisper) e o modelo **Whisper large-v3-turbo**. Fala a mesma língua que a API da OpenAI: qualquer cliente que aceite outro endereço base funciona sem mudanças.
 
