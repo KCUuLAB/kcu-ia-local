@@ -70,12 +70,6 @@ As três peças são independentes: podes usar só uma. Quando estão na mesma m
 
 ---
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## 1. Transcrição local
 
 > **Nota (2026-12-06):** tirámos este servidor do nosso PC e já não o usamos no dia a dia. O código fica aqui tal como estava na primeira versão, para quem o quiser montar.
@@ -125,12 +119,6 @@ A lista completa está em [transcricao/README.md](transcricao/README.md).
 
 ---
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## 2. Ollama: Qwen em português de Portugal
 
 Os modelos pequenos tendem a escorregar para o português do Brasil. Este [Modelfile](ollama/Modelfile) junta ao **Qwen 3.5 9B** uma instrução de sistema que obriga a responder em pt-PT, com vocabulário de cá, e os parâmetros de amostragem recomendados para o modelo.
@@ -147,12 +135,6 @@ ollama run kcu "What is a GPU?"
 Para usar a partir de clientes OpenAI: endereço `http://127.0.0.1:11434/v1`, modelo `kcu`. Mais em [ollama/README.md](ollama/README.md).
 
 ---
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## 3. Pipeline ComfyUI
 
@@ -229,12 +211,6 @@ Exemplo completo, com encadeamento de planos, em [comfyui-pipeline/README.md](co
 | 💡 **[Ideias no GitHub](https://github.com/orgs/KCUuLAB/discussions/categories/ideas)** | Propõe melhorias: as boas entram, com o teu nome. |
 | ▶️ **[KCU Lab no YouTube](https://www.youtube.com/@KCUuLab)** | Vídeos completos, do início ao fim, sem cortes. |
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## Licenças dos modelos
 
 Este repositório **não inclui pesos de modelos**: só links. Cada modelo tem a sua licença, que tens de respeitar:
@@ -251,12 +227,6 @@ Este repositório **não inclui pesos de modelos**: só links. Cada modelo tem a
 
 Licenças confirmadas nas páginas dos modelos a 24/11/2026. Confirma tu também antes de usar: podem mudar.
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## Episódios
 
 A série no YouTube mostra estas ferramentas a ser usadas e melhoradas sem cortes. Cada episódio tem uma versão do código (`ep01`, `ep02`…) para veres exatamente o que apareceu no vídeo.
@@ -266,12 +236,6 @@ A série no YouTube mostra estas ferramentas a ser usadas e melhoradas sem corte
 | 00 | *em breve* | [ep00](../../tree/ep00) | Primeira versão pública |
 
 O que mudou em cada versão está no [CHANGELOG](CHANGELOG.md).
-
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
 
 ## FAQ
 
@@ -310,12 +274,6 @@ Vai às [Discussions](https://github.com/orgs/KCUuLAB/discussions). As ideias qu
 - [kcu-stack](https://github.com/KCUuLAB/kcu-stack): o resto do nosso servidor caseiro.
 - Outras ferramentas em [github.com/KCUuLAB](https://github.com/KCUuLAB) e os vídeos no [YouTube](https://www.youtube.com/@KCUuLab).
 
-<div align="right">
-
-[![][voltar]](#readme-top)
-
-</div>
-
 ## Licença
 
 [PolyForm Noncommercial 1.0.0](LICENSE): podes usar, estudar, alterar e partilhar **para uso pessoal e sem fins comerciais**. Vender, revender ou usar isto num negócio precisa de autorização: fala connosco no Instagram [@kcuu.lab](https://www.instagram.com/kcuu.lab).
@@ -331,7 +289,6 @@ A licença cobre o código e a documentação deste repositório, não os modelo
 [![][voltar]](#readme-top)
 
 </div>
-
 
 [voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
 [discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
