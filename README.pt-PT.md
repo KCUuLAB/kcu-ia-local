@@ -30,9 +30,9 @@
 
 </details>
 
-> **Isto é uma ideia, não um produto.** É a forma como nós corremos IA no nosso próprio PC, sem nuvem e sem mensalidades. Está aqui de graça para quem quiser pegar e adaptar ao seu. Sem suporte e sem garantias.
+> **Isto é uma ideia, não um produto.** É uma forma de correr IA no teu próprio PC, sem nuvem e sem mensalidades. Está aqui de graça para quem quiser pegar e adaptar ao seu. Sem suporte e sem garantias.
 
-Três peças de IA local que montámos para o nosso servidor caseiro, já sem nada nosso lá dentro (a transcrição já não a corremos: ver a nota na secção 1):
+Três peças de IA local, independentes umas das outras. Escolhe a que te resolve um problema:
 
 1. **[Transcrição](transcricao/)**: um servidor com a mesma API da OpenAI que transcreve áudio e vídeo com o Whisper large-v3-turbo, com tempos por palavra. Antes de carregar, liberta a placa gráfica (pede ao ComfyUI e ao Ollama para largarem os modelos).
 2. **[Ollama em pt-PT](ollama/)**: um Modelfile que põe o Qwen 3.5 9B a responder sempre em **português de Portugal**.
@@ -72,7 +72,7 @@ As três peças são independentes: podes usar só uma. Quando estão na mesma m
 
 ## 1. Transcrição local
 
-> **Nota (2026-12-06):** tirámos este servidor do nosso PC e já não o usamos no dia a dia. O código fica aqui tal como estava na primeira versão, para quem o quiser montar.
+> **Quando vale a pena:** se já tens programas que falam com a API da OpenAI e queres transcrever sem enviar o áudio para fora. Se só queres legendas num vídeo, um editor com Whisper chega.
 
 Servidor FastAPI com o [faster-whisper](https://github.com/SYSTRAN/faster-whisper) e o modelo **Whisper large-v3-turbo**. Fala a mesma língua que a API da OpenAI: qualquer cliente que aceite outro endereço base funciona sem mudanças.
 
@@ -271,7 +271,7 @@ Vai às [Discussions](https://github.com/orgs/KCUuLAB/discussions). As ideias qu
 
 ## Mais do KCU Lab
 
-- [kcu-stack](https://github.com/KCUuLAB/kcu-stack): o resto do nosso servidor caseiro.
+- [kcu-stack](https://github.com/KCUuLAB/kcu-stack): o guia para montares o teu servidor de casa.
 - Outras ferramentas em [github.com/KCUuLAB](https://github.com/KCUuLAB) e os vídeos no [YouTube](https://www.youtube.com/@KCUuLab).
 
 ## Licença

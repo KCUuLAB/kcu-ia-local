@@ -30,9 +30,9 @@
 
 </details>
 
-> **This is an idea, not a product.** It is how we run AI on our own PC, with no cloud and no monthly fees. It is here for free for anyone who wants to take it and adapt it to their own setup. No support and no warranty.
+> **This is an idea, not a product.** It is one way to run AI on your own PC, with no cloud and no monthly fees. It is here for free for anyone who wants to take it and adapt it to their own setup. No support and no warranty.
 
-Three pieces of local AI that we built for our home server, now with nothing of ours left inside (we no longer run the transcription: see the note in section 1):
+Three pieces of local AI, independent of each other. Choose the one that solves a problem for you:
 
 1. **[Transcription](transcricao/)**: a server with the same API as OpenAI that transcribes audio and video with Whisper large-v3-turbo, with per-word timings. Before loading, it frees the graphics card (it asks ComfyUI and Ollama to let go of their models).
 2. **[Ollama in pt-PT](ollama/)**: a Modelfile that makes Qwen 3.5 9B always answer in **European Portuguese**.
@@ -72,7 +72,7 @@ The three pieces are independent: you can use just one. When they are on the sam
 
 ## 1. Local transcription
 
-> **Note (2026-12-06):** we took this server off our PC and no longer use it day to day. The code stays here as it was in the first version, for anyone who wants to set it up.
+> **When it is worth it:** if you already have programs that speak to the OpenAI API and want to transcribe without sending the audio out. If you only want captions on a video, an editor with Whisper is enough.
 
 A FastAPI server with [faster-whisper](https://github.com/SYSTRAN/faster-whisper) and the **Whisper large-v3-turbo** model. It speaks the same language as the OpenAI API: any client that accepts another base address works without changes.
 
@@ -271,7 +271,7 @@ Go to the [Discussions](https://github.com/orgs/KCUuLAB/discussions). Ideas that
 
 ## More from KCU Lab
 
-- [kcu-stack](https://github.com/KCUuLAB/kcu-stack): the rest of our home server.
+- [kcu-stack](https://github.com/KCUuLAB/kcu-stack): the guide to building your own home server.
 - Other tools at [github.com/KCUuLAB](https://github.com/KCUuLAB) and the videos on [YouTube](https://www.youtube.com/@KCUuLab).
 
 ## Licence

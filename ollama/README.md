@@ -1,4 +1,4 @@
-# Ollama: Qwen em português de Portugal (o nosso modelo "kcu")
+# Ollama: Qwen em português de Portugal (modelo «kcu»)
 
 Um [Modelfile](Modelfile) que pega no **Qwen 3.5 9B** e o obriga a responder em **português de Portugal**, com vocabulário de cá (ecrã, telemóvel, ficheiro, utilizador). Não há pesos novos: é o mesmo modelo com uma instrução de sistema e os parâmetros de amostragem recomendados.
 

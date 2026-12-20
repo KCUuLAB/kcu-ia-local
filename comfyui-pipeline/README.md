@@ -8,7 +8,7 @@ Um script (`pipeline.py`) que manda trabalho ao teu ComfyUI local pela API e des
 
 Mais duas ajudas com ffmpeg: `ultimo-fotograma` (para o plano seguinte começar onde o anterior acabou) e `suavizar` (passa o clip para 32 fps e aumenta o tamanho).
 
-Requisitos, modelos e licenças estão no [README principal](../README.md#3-pipeline-comfyui).
+Requisitos, modelos e licenças estão no [README principal](../README.pt-PT.md#3-pipeline-comfyui).
 
 ## Ficheiros
 
