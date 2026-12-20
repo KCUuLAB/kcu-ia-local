@@ -30,12 +30,12 @@
 
 </details>
 
-> **Isto é uma ideia, não um produto.** É uma forma de correr IA no teu próprio PC, sem nuvem e sem mensalidades. Está aqui de graça para quem quiser pegar e adaptar ao seu. Sem suporte e sem garantias.
+> **IA no teu próprio PC, sem nuvem e sem mensalidades.** Grátis para uso pessoal. Sem suporte e sem garantias.
 
 Três peças de IA local, independentes umas das outras. Escolhe a que te resolve um problema:
 
 1. **[Transcrição](transcricao/)**: um servidor com a mesma API da OpenAI que transcreve áudio e vídeo com o Whisper large-v3-turbo, com tempos por palavra. Antes de carregar, liberta a placa gráfica (pede ao ComfyUI e ao Ollama para largarem os modelos).
-2. **[Ollama em pt-PT](ollama/)**: um Modelfile que põe o Qwen 3.5 9B a responder sempre em **português de Portugal**.
+2. **[Ollama em pt-PT](ollama/)**: um Modelfile que configura o Qwen 3.5 9B para responder em **português de Portugal**. Ainda pode falhar numa palavra ou outra.
 3. **[Pipeline ComfyUI](comfyui-pipeline/)**: imagem (Z-Image Turbo) → edição com a mesma personagem (Qwen-Image-Edit 2511) → vídeo (Wan 2.2), tudo pela linha de comandos.
 
 ## Como encaixa
@@ -121,7 +121,7 @@ A lista completa está em [transcricao/README.md](transcricao/README.md).
 
 ## 2. Ollama: Qwen em português de Portugal
 
-Os modelos pequenos tendem a escorregar para o português do Brasil. Este [Modelfile](ollama/Modelfile) junta ao **Qwen 3.5 9B** uma instrução de sistema que obriga a responder em pt-PT, com vocabulário de cá, e os parâmetros de amostragem recomendados para o modelo.
+Os modelos pequenos tendem a escorregar para o português do Brasil. Este [Modelfile](ollama/Modelfile) junta ao **Qwen 3.5 9B** uma instrução de sistema que lhe pede para responder em pt-PT, com vocabulário de cá, e os parâmetros de amostragem recomendados para o modelo.
 
 **Requisitos**: [Ollama](https://ollama.com) recente; **7–8 GB** de VRAM livre (ou um Mac com Apple Silicon e 16 GB de memória).
 
@@ -158,19 +158,33 @@ Um script de linha de comandos que manda fluxos ao teu [ComfyUI](https://github.
 
 **Modelos** (põe cada ficheiro na pasta indicada dentro de `ComfyUI/models/`)
 
-| Ficheiro | Pasta | Onde |
-|---|---|---|
-| `z_image_turbo_bf16.safetensors` | `diffusion_models` | [Comfy-Org/z_image_turbo](https://huggingface.co/Comfy-Org/z_image_turbo) |
-| `qwen_3_4b.safetensors` | `text_encoders` | [Comfy-Org/z_image_turbo](https://huggingface.co/Comfy-Org/z_image_turbo) |
-| `ae.safetensors` | `vae` | [Comfy-Org/z_image_turbo](https://huggingface.co/Comfy-Org/z_image_turbo) |
-| `qwen_image_edit_2511_fp8mixed.safetensors` | `diffusion_models` | [Comfy-Org/Qwen-Image-Edit_ComfyUI](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI) |
-| `qwen_2.5_vl_7b_fp8_scaled.safetensors` | `text_encoders` | [Comfy-Org/Qwen-Image_ComfyUI](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI) |
-| `qwen_image_vae.safetensors` | `vae` | [Comfy-Org/Qwen-Image_ComfyUI](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI) |
-| `Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors` | `loras` | [lightx2v/Qwen-Image-Edit-2511-Lightning](https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning) |
-| `wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors` e `..._low_noise_...` | `diffusion_models` | [Comfy-Org/Wan_2.2_ComfyUI_Repackaged](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged) |
-| `wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors` e `..._low_noise...` | `loras` | [Comfy-Org/Wan_2.2_ComfyUI_Repackaged](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged) |
-| `umt5_xxl_fp8_e4m3fn_scaled.safetensors` | `text_encoders` | [Comfy-Org/Wan_2.1_ComfyUI_repackaged](https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged) |
-| `wan_2.1_vae.safetensors` | `vae` | [Comfy-Org/Wan_2.2_ComfyUI_Repackaged](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged) |
+**Imagem: Z-Image Turbo** · em [z_image_turbo](https://huggingface.co/Comfy-Org/z_image_turbo)
+
+| Ficheiro | Pasta |
+|---|---|
+| `z_image_turbo_bf16.safetensors` | `diffusion_models` |
+| `qwen_3_4b.safetensors` | `text_encoders` |
+| `ae.safetensors` | `vae` |
+
+**Edição: Qwen-Image-Edit 2511** · em [Qwen-Image-Edit_ComfyUI](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI), [Qwen-Image_ComfyUI](https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI), [Qwen-Image-Edit-2511-Lightning](https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning)
+
+| Ficheiro | Pasta |
+|---|---|
+| `qwen_image_edit_2511_fp8mixed.safetensors` | `diffusion_models` |
+| `qwen_2.5_vl_7b_fp8_scaled.safetensors` | `text_encoders` |
+| `qwen_image_vae.safetensors` | `vae` |
+| `Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors` | `loras` |
+
+**Vídeo: Wan 2.2** · em [Wan_2.2_ComfyUI_Repackaged](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged), [Wan_2.1_ComfyUI_repackaged](https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged)
+
+| Ficheiro | Pasta |
+|---|---|
+| `wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors` | `diffusion_models` |
+| `wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors` | `diffusion_models` |
+| `wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors` | `loras` |
+| `wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors` | `loras` |
+| `umt5_xxl_fp8_e4m3fn_scaled.safetensors` | `text_encoders` |
+| `wan_2.1_vae.safetensors` | `vae` |
 
 Se usares outras variantes (ex.: `z_image_turbo_int8_convrot`, `qwen_3_4b_fp8_mixed` para poupar VRAM), muda os nomes no `config.json`.
 
